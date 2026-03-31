@@ -86,14 +86,6 @@ Uses simplified Keplerian orbital mechanics:
 
 ---
 
-## 🎤 Hackathon Pitch (6 lines)
-
-> "Space Object Tracker gives you a real-time window into Earth orbit.
-> We pull live ISS position data every 5 seconds and render it on an interactive world map.
-> Using Keplerian orbital mechanics, we predict the next 2 hours of ground track.
-> We also estimate when the ISS will next fly over your location.
-> The system monitors proximity between tracked objects and flags potential alerts.
-> Built entirely in Python — Streamlit, Folium, and orbital math — in under 48 hours."
 
 ---
 
